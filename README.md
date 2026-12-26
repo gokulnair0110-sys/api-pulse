@@ -64,5 +64,5 @@ python -m api_pulse.cli check --config checks.example.json --webhook "https://di
 ## Running Tests
 
 ```bash
-pytest -v
+python -m pytest -v
 ```
